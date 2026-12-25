@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bnr-1",
+    "title": "Yeni Nesil Sistemler Vatan’da",
+    "subtitle": "Yüksek FPS ve sessiz soğutma odaklı hazır kasalar",
+    "ctaLabel": "Ürünleri İncele",
+    "ctaHref": "/kategori/masaustu-pc",
+    "imageUrl": "/images/banners/banner-1.svg",
+    "order": 1
+  },
+  {
+    "id": "bnr-2",
+    "title": "Profesyonel Monitör Seçkisi",
+    "subtitle": "Yüksek tazeleme hızı ve renk doğruluğu bir arada",
+    "ctaLabel": "Monitörlere Git",
+    "ctaHref": "/kategori/monitor",
+    "imageUrl": "/images/banners/banner-2.svg",
+    "order": 2
+  },
+  {
+    "id": "bnr-3",
+    "title": "Hızlı Depolama Yükseltmesi",
+    "subtitle": "NVMe SSD modellerinde stokta hemen teslim",
+    "ctaLabel": "SSD’leri Gör",
+    "ctaHref": "/kategori/depolama-ssd",
+    "imageUrl": "/images/banners/banner-3.svg",
+    "order": 3
+  }
+]

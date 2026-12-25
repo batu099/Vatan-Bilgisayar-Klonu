@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "prd-1",
+    "slug": "asus-dizustu-bilgisayar-model-1",
+    "sku": "VTN-100001",
+    "title": "ASUS Dizüstü Bilgisayar Pro Seri 1",
+    "brandSlug": "asus",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 1499,
+    "oldPrice": 1666,
+    "discountPercent": 10,
+    "rating": 3.6,
+    "reviewCount": 4,
+    "stock": 0,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "ASUS",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-1-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-1-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-12-21T17:12:27.787Z"
+  },
+  {
+    "id": "prd-2",
+    "slug": "msi-masaustu-pc-model-2",
+    "sku": "VTN-100002",
+    "title": "MSI Masaüstü PC Pro Seri 2",
+    "brandSlug": "msi",
+    "categorySlug": "masaustu-pc",
+    "price": 2869,
+    "rating": 3.9,
+    "reviewCount": 11,
+    "stock": 4,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-2-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-2-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-20T17:12:27.788Z"
+  },
+  {
+    "id": "prd-3",
+    "slug": "lenovo-ekran-karti-model-3",
+    "sku": "VTN-100003",
+    "title": "Lenovo Ekran Kartı Pro Seri 3",
+    "brandSlug": "lenovo",
+    "categorySlug": "ekran-karti",
+    "price": 4239,
+    "rating": 4.2,
+    "reviewCount": 18,
+    "stock": 5,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-3-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-3-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-19T17:12:27.788Z"
+  },
+  {
+    "id": "prd-4",
+    "slug": "hp-islemci-model-4",
+    "sku": "VTN-100004",
+    "title": "HP İşlemci Pro Seri 4",
+    "brandSlug": "hp",
+    "categorySlug": "islemci",
+    "price": 5609,
+    "oldPrice": 6447,
+    "discountPercent": 13,
+    "rating": 4.5,
+    "reviewCount": 25,
+    "stock": 6,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-4-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-4-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-12-18T17:12:27.788Z"
+  },
+  {
+    "id": "prd-5",
+    "slug": "apple-anakart-model-5",
+    "sku": "VTN-100005",
+    "title": "Apple Anakart Pro Seri 5",
+    "brandSlug": "apple",
+    "categorySlug": "anakart",
+    "price": 6979,
+    "rating": 4.8,
+    "reviewCount": 32,
+    "stock": 7,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-5-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-5-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-12-17T17:12:27.788Z"
+  },
+  {
+    "id": "prd-6",
+    "slug": "logitech-monitor-model-6",
+    "sku": "VTN-100006",
+    "title": "Logitech G Monitör Pro Seri 6",
+    "brandSlug": "logitech",
+    "categorySlug": "monitor",
+    "price": 8349,
+    "rating": 3.7,
+    "reviewCount": 39,
+    "stock": 8,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-6-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-6-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-16T17:12:27.788Z"
+  },
+  {
+    "id": "prd-7",
+    "slug": "samsung-klavye-mouse-model-7",
+    "sku": "VTN-100007",
+    "title": "Samsung Klavye & Mouse Pro Seri 7",
+    "brandSlug": "samsung",
+    "categorySlug": "klavye-mouse",
+    "price": 9719,
+    "oldPrice": 11570,
+    "discountPercent": 16,
+    "rating": 4,
+    "reviewCount": 46,
+    "stock": 9,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-7-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-7-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-12-15T17:12:27.788Z"
+  },
+  {
+    "id": "prd-8",
+    "slug": "gigabyte-kulaklik-model-8",
+    "sku": "VTN-100008",
+    "title": "Gigabyte Oyuncu Kulaklığı Pro Seri 8",
+    "brandSlug": "gigabyte",
+    "categorySlug": "kulaklik",
+    "price": 11089,
+    "rating": 4.3,
+    "reviewCount": 53,
+    "stock": 10,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-8-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-8-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-14T17:12:27.788Z"
+  },
+  {
+    "id": "prd-9",
+    "slug": "corsair-depolama-ssd-model-9",
+    "sku": "VTN-100009",
+    "title": "Corsair SSD & Depolama Pro Seri 9",
+    "brandSlug": "corsair",
+    "categorySlug": "depolama-ssd",
+    "price": 12459,
+    "rating": 4.6,
+    "reviewCount": 60,
+    "stock": 11,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-9-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-9-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-12-13T17:12:27.788Z"
+  },
+  {
+    "id": "prd-10",
+    "slug": "kingston-telefon-tablet-model-10",
+    "sku": "VTN-100010",
+    "title": "Kingston Telefon & Tablet Pro Seri 10",
+    "brandSlug": "kingston",
+    "categorySlug": "telefon-tablet",
+    "price": 13829,
+    "oldPrice": 17073,
+    "discountPercent": 19,
+    "rating": 4.9,
+    "reviewCount": 67,
+    "stock": 12,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-10-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-10-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-12-12T17:12:27.788Z"
+  },
+  {
+    "id": "prd-11",
+    "slug": "asus-ag-urunleri-model-11",
+    "sku": "VTN-100011",
+    "title": "ASUS Ağ Ürünleri Pro Seri 11",
+    "brandSlug": "asus",
+    "categorySlug": "ag-urunleri",
+    "price": 15199,
+    "rating": 3.8,
+    "reviewCount": 74,
+    "stock": 13,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-11-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-11-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-11T17:12:27.788Z"
+  },
+  {
+    "id": "prd-12",
+    "slug": "msi-guc-kaynagi-kasa-model-12",
+    "sku": "VTN-100012",
+    "title": "MSI Kasa & Güç Kaynağı Pro Seri 12",
+    "brandSlug": "msi",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 16569,
+    "rating": 4.1,
+    "reviewCount": 81,
+    "stock": 14,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-12-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-12-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-10T17:12:27.788Z"
+  },
+  {
+    "id": "prd-13",
+    "slug": "lenovo-dizustu-bilgisayar-model-13",
+    "sku": "VTN-100013",
+    "title": "Lenovo Dizüstü Bilgisayar Pro Seri 13",
+    "brandSlug": "lenovo",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 17939,
+    "oldPrice": 22999,
+    "discountPercent": 22,
+    "rating": 4.4,
+    "reviewCount": 88,
+    "stock": 15,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-13-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-13-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-12-09T17:12:27.788Z"
+  },
+  {
+    "id": "prd-14",
+    "slug": "hp-masaustu-pc-model-14",
+    "sku": "VTN-100014",
+    "title": "HP Masaüstü PC Pro Seri 14",
+    "brandSlug": "hp",
+    "categorySlug": "masaustu-pc",
+    "price": 19309,
+    "rating": 4.7,
+    "reviewCount": 95,
+    "stock": 16,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-14-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-14-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-08T17:12:27.788Z"
+  },
+  {
+    "id": "prd-15",
+    "slug": "apple-ekran-karti-model-15",
+    "sku": "VTN-100015",
+    "title": "Apple Ekran Kartı Pro Seri 15",
+    "brandSlug": "apple",
+    "categorySlug": "ekran-karti",
+    "price": 20679,
+    "rating": 3.6,
+    "reviewCount": 102,
+    "stock": 17,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-15-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-15-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-07T17:12:27.788Z"
+  },
+  {
+    "id": "prd-16",
+    "slug": "logitech-islemci-model-16",
+    "sku": "VTN-100016",
+    "title": "Logitech G İşlemci Pro Seri 16",
+    "brandSlug": "logitech",
+    "categorySlug": "islemci",
+    "price": 22049,
+    "oldPrice": 29399,
+    "discountPercent": 25,
+    "rating": 3.9,
+    "reviewCount": 109,
+    "stock": 0,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "Logitech G",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-16-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-16-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-12-06T17:12:27.788Z"
+  },
+  {
+    "id": "prd-17",
+    "slug": "samsung-anakart-model-17",
+    "sku": "VTN-100017",
+    "title": "Samsung Anakart Pro Seri 17",
+    "brandSlug": "samsung",
+    "categorySlug": "anakart",
+    "price": 23419,
+    "rating": 4.2,
+    "reviewCount": 116,
+    "stock": 19,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-17-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-17-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-12-05T17:12:27.788Z"
+  },
+  {
+    "id": "prd-18",
+    "slug": "gigabyte-monitor-model-18",
+    "sku": "VTN-100018",
+    "title": "Gigabyte Monitör Pro Seri 18",
+    "brandSlug": "gigabyte",
+    "categorySlug": "monitor",
+    "price": 24789,
+    "rating": 4.5,
+    "reviewCount": 123,
+    "stock": 20,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-18-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-18-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-04T17:12:27.788Z"
+  },
+  {
+    "id": "prd-19",
+    "slug": "corsair-klavye-mouse-model-19",
+    "sku": "VTN-100019",
+    "title": "Corsair Klavye & Mouse Pro Seri 19",
+    "brandSlug": "corsair",
+    "categorySlug": "klavye-mouse",
+    "price": 26159,
+    "oldPrice": 36332,
+    "discountPercent": 28,
+    "rating": 4.8,
+    "reviewCount": 130,
+    "stock": 21,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-19-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-19-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-12-03T17:12:27.788Z"
+  },
+  {
+    "id": "prd-20",
+    "slug": "kingston-kulaklik-model-20",
+    "sku": "VTN-100020",
+    "title": "Kingston Oyuncu Kulaklığı Pro Seri 20",
+    "brandSlug": "kingston",
+    "categorySlug": "kulaklik",
+    "price": 27529,
+    "rating": 3.7,
+    "reviewCount": 137,
+    "stock": 22,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-20-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-20-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-12-02T17:12:27.788Z"
+  },
+  {
+    "id": "prd-21",
+    "slug": "asus-depolama-ssd-model-21",
+    "sku": "VTN-100021",
+    "title": "ASUS SSD & Depolama Pro Seri 21",
+    "brandSlug": "asus",
+    "categorySlug": "depolama-ssd",
+    "price": 28899,
+    "rating": 4,
+    "reviewCount": 144,
+    "stock": 23,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-21-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-21-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-12-01T17:12:27.788Z"
+  },
+  {
+    "id": "prd-22",
+    "slug": "msi-telefon-tablet-model-22",
+    "sku": "VTN-100022",
+    "title": "MSI Telefon & Tablet Pro Seri 22",
+    "brandSlug": "msi",
+    "categorySlug": "telefon-tablet",
+    "price": 30269,
+    "oldPrice": 43868,
+    "discountPercent": 31,
+    "rating": 4.3,
+    "reviewCount": 151,
+    "stock": 24,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-22-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-22-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-30T17:12:27.788Z"
+  },
+  {
+    "id": "prd-23",
+    "slug": "lenovo-ag-urunleri-model-23",
+    "sku": "VTN-100023",
+    "title": "Lenovo Ağ Ürünleri Pro Seri 23",
+    "brandSlug": "lenovo",
+    "categorySlug": "ag-urunleri",
+    "price": 31639,
+    "rating": 4.6,
+    "reviewCount": 158,
+    "stock": 25,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-23-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-23-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-29T17:12:27.788Z"
+  },
+  {
+    "id": "prd-24",
+    "slug": "hp-guc-kaynagi-kasa-model-24",
+    "sku": "VTN-100024",
+    "title": "HP Kasa & Güç Kaynağı Pro Seri 24",
+    "brandSlug": "hp",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 33009,
+    "rating": 4.9,
+    "reviewCount": 165,
+    "stock": 26,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-24-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-24-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-28T17:12:27.788Z"
+  },
+  {
+    "id": "prd-25",
+    "slug": "apple-dizustu-bilgisayar-model-25",
+    "sku": "VTN-100025",
+    "title": "Apple Dizüstü Bilgisayar Pro Seri 25",
+    "brandSlug": "apple",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 34379,
+    "oldPrice": 52089,
+    "discountPercent": 34,
+    "rating": 3.8,
+    "reviewCount": 172,
+    "stock": 27,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-25-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-25-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-11-27T17:12:27.788Z"
+  },
+  {
+    "id": "prd-26",
+    "slug": "logitech-masaustu-pc-model-26",
+    "sku": "VTN-100026",
+    "title": "Logitech G Masaüstü PC Pro Seri 26",
+    "brandSlug": "logitech",
+    "categorySlug": "masaustu-pc",
+    "price": 35749,
+    "rating": 4.1,
+    "reviewCount": 179,
+    "stock": 28,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-26-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-26-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-26T17:12:27.788Z"
+  },
+  {
+    "id": "prd-27",
+    "slug": "samsung-ekran-karti-model-27",
+    "sku": "VTN-100027",
+    "title": "Samsung Ekran Kartı Pro Seri 27",
+    "brandSlug": "samsung",
+    "categorySlug": "ekran-karti",
+    "price": 37119,
+    "rating": 4.4,
+    "reviewCount": 186,
+    "stock": 29,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-27-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-27-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-25T17:12:27.788Z"
+  },
+  {
+    "id": "prd-28",
+    "slug": "gigabyte-islemci-model-28",
+    "sku": "VTN-100028",
+    "title": "Gigabyte İşlemci Pro Seri 28",
+    "brandSlug": "gigabyte",
+    "categorySlug": "islemci",
+    "price": 38489,
+    "oldPrice": 43738,
+    "discountPercent": 12,
+    "rating": 4.7,
+    "reviewCount": 193,
+    "stock": 30,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-28-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-28-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-24T17:12:27.788Z"
+  },
+  {
+    "id": "prd-29",
+    "slug": "corsair-anakart-model-29",
+    "sku": "VTN-100029",
+    "title": "Corsair Anakart Pro Seri 29",
+    "brandSlug": "corsair",
+    "categorySlug": "anakart",
+    "price": 39859,
+    "rating": 3.6,
+    "reviewCount": 200,
+    "stock": 31,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-29-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-29-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-11-23T17:12:27.788Z"
+  },
+  {
+    "id": "prd-30",
+    "slug": "kingston-monitor-model-30",
+    "sku": "VTN-100030",
+    "title": "Kingston Monitör Pro Seri 30",
+    "brandSlug": "kingston",
+    "categorySlug": "monitor",
+    "price": 41229,
+    "rating": 3.9,
+    "reviewCount": 207,
+    "stock": 32,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-30-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-30-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-22T17:12:27.788Z"
+  },
+  {
+    "id": "prd-31",
+    "slug": "asus-klavye-mouse-model-31",
+    "sku": "VTN-100031",
+    "title": "ASUS Klavye & Mouse Pro Seri 31",
+    "brandSlug": "asus",
+    "categorySlug": "klavye-mouse",
+    "price": 42599,
+    "oldPrice": 50116,
+    "discountPercent": 15,
+    "rating": 4.2,
+    "reviewCount": 214,
+    "stock": 0,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "ASUS",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-31-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-31-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-21T17:12:27.788Z"
+  },
+  {
+    "id": "prd-32",
+    "slug": "msi-kulaklik-model-32",
+    "sku": "VTN-100032",
+    "title": "MSI Oyuncu Kulaklığı Pro Seri 32",
+    "brandSlug": "msi",
+    "categorySlug": "kulaklik",
+    "price": 43969,
+    "rating": 4.5,
+    "reviewCount": 221,
+    "stock": 34,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-32-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-32-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-20T17:12:27.788Z"
+  },
+  {
+    "id": "prd-33",
+    "slug": "lenovo-depolama-ssd-model-33",
+    "sku": "VTN-100033",
+    "title": "Lenovo SSD & Depolama Pro Seri 33",
+    "brandSlug": "lenovo",
+    "categorySlug": "depolama-ssd",
+    "price": 45339,
+    "rating": 4.8,
+    "reviewCount": 228,
+    "stock": 35,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-33-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-33-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-11-19T17:12:27.788Z"
+  },
+  {
+    "id": "prd-34",
+    "slug": "hp-telefon-tablet-model-34",
+    "sku": "VTN-100034",
+    "title": "HP Telefon & Tablet Pro Seri 34",
+    "brandSlug": "hp",
+    "categorySlug": "telefon-tablet",
+    "price": 46709,
+    "oldPrice": 56962,
+    "discountPercent": 18,
+    "rating": 3.7,
+    "reviewCount": 235,
+    "stock": 36,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-34-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-34-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-18T17:12:27.788Z"
+  },
+  {
+    "id": "prd-35",
+    "slug": "apple-ag-urunleri-model-35",
+    "sku": "VTN-100035",
+    "title": "Apple Ağ Ürünleri Pro Seri 35",
+    "brandSlug": "apple",
+    "categorySlug": "ag-urunleri",
+    "price": 48079,
+    "rating": 4,
+    "reviewCount": 242,
+    "stock": 37,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-35-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-35-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-17T17:12:27.788Z"
+  },
+  {
+    "id": "prd-36",
+    "slug": "logitech-guc-kaynagi-kasa-model-36",
+    "sku": "VTN-100036",
+    "title": "Logitech G Kasa & Güç Kaynağı Pro Seri 36",
+    "brandSlug": "logitech",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 49449,
+    "rating": 4.3,
+    "reviewCount": 249,
+    "stock": 38,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-36-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-36-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-16T17:12:27.788Z"
+  },
+  {
+    "id": "prd-37",
+    "slug": "samsung-dizustu-bilgisayar-model-37",
+    "sku": "VTN-100037",
+    "title": "Samsung Dizüstü Bilgisayar Pro Seri 37",
+    "brandSlug": "samsung",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 50819,
+    "oldPrice": 64328,
+    "discountPercent": 21,
+    "rating": 4.6,
+    "reviewCount": 256,
+    "stock": 39,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-37-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-37-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-11-15T17:12:27.788Z"
+  },
+  {
+    "id": "prd-38",
+    "slug": "gigabyte-masaustu-pc-model-38",
+    "sku": "VTN-100038",
+    "title": "Gigabyte Masaüstü PC Pro Seri 38",
+    "brandSlug": "gigabyte",
+    "categorySlug": "masaustu-pc",
+    "price": 52189,
+    "rating": 4.9,
+    "reviewCount": 263,
+    "stock": 40,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-38-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-38-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-14T17:12:27.788Z"
+  },
+  {
+    "id": "prd-39",
+    "slug": "corsair-ekran-karti-model-39",
+    "sku": "VTN-100039",
+    "title": "Corsair Ekran Kartı Pro Seri 39",
+    "brandSlug": "corsair",
+    "categorySlug": "ekran-karti",
+    "price": 53559,
+    "rating": 3.8,
+    "reviewCount": 270,
+    "stock": 41,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-39-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-39-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-13T17:12:27.788Z"
+  },
+  {
+    "id": "prd-40",
+    "slug": "kingston-islemci-model-40",
+    "sku": "VTN-100040",
+    "title": "Kingston İşlemci Pro Seri 40",
+    "brandSlug": "kingston",
+    "categorySlug": "islemci",
+    "price": 54929,
+    "oldPrice": 72275,
+    "discountPercent": 24,
+    "rating": 4.1,
+    "reviewCount": 277,
+    "stock": 42,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-40-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-40-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-12T17:12:27.788Z"
+  },
+  {
+    "id": "prd-41",
+    "slug": "asus-anakart-model-41",
+    "sku": "VTN-100041",
+    "title": "ASUS Anakart Pro Seri 41",
+    "brandSlug": "asus",
+    "categorySlug": "anakart",
+    "price": 56299,
+    "rating": 4.4,
+    "reviewCount": 284,
+    "stock": 43,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-41-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-41-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-11-11T17:12:27.788Z"
+  },
+  {
+    "id": "prd-42",
+    "slug": "msi-monitor-model-42",
+    "sku": "VTN-100042",
+    "title": "MSI Monitör Pro Seri 42",
+    "brandSlug": "msi",
+    "categorySlug": "monitor",
+    "price": 57669,
+    "rating": 4.7,
+    "reviewCount": 291,
+    "stock": 44,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-42-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-42-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-10T17:12:27.788Z"
+  },
+  {
+    "id": "prd-43",
+    "slug": "lenovo-klavye-mouse-model-43",
+    "sku": "VTN-100043",
+    "title": "Lenovo Klavye & Mouse Pro Seri 43",
+    "brandSlug": "lenovo",
+    "categorySlug": "klavye-mouse",
+    "price": 59039,
+    "oldPrice": 80875,
+    "discountPercent": 27,
+    "rating": 3.6,
+    "reviewCount": 298,
+    "stock": 45,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-43-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-43-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-09T17:12:27.788Z"
+  },
+  {
+    "id": "prd-44",
+    "slug": "hp-kulaklik-model-44",
+    "sku": "VTN-100044",
+    "title": "HP Oyuncu Kulaklığı Pro Seri 44",
+    "brandSlug": "hp",
+    "categorySlug": "kulaklik",
+    "price": 60409,
+    "rating": 3.9,
+    "reviewCount": 305,
+    "stock": 46,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-44-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-44-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-08T17:12:27.788Z"
+  },
+  {
+    "id": "prd-45",
+    "slug": "apple-depolama-ssd-model-45",
+    "sku": "VTN-100045",
+    "title": "Apple SSD & Depolama Pro Seri 45",
+    "brandSlug": "apple",
+    "categorySlug": "depolama-ssd",
+    "price": 61779,
+    "rating": 4.2,
+    "reviewCount": 312,
+    "stock": 47,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-45-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-45-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-11-07T17:12:27.788Z"
+  },
+  {
+    "id": "prd-46",
+    "slug": "logitech-telefon-tablet-model-46",
+    "sku": "VTN-100046",
+    "title": "Logitech G Telefon & Tablet Pro Seri 46",
+    "brandSlug": "logitech",
+    "categorySlug": "telefon-tablet",
+    "price": 63149,
+    "oldPrice": 90213,
+    "discountPercent": 30,
+    "rating": 4.5,
+    "reviewCount": 319,
+    "stock": 0,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "Logitech G",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-46-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-46-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-11-06T17:12:27.788Z"
+  },
+  {
+    "id": "prd-47",
+    "slug": "samsung-ag-urunleri-model-47",
+    "sku": "VTN-100047",
+    "title": "Samsung Ağ Ürünleri Pro Seri 47",
+    "brandSlug": "samsung",
+    "categorySlug": "ag-urunleri",
+    "price": 64519,
+    "rating": 4.8,
+    "reviewCount": 326,
+    "stock": 4,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-47-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-47-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-05T17:12:27.788Z"
+  },
+  {
+    "id": "prd-48",
+    "slug": "gigabyte-guc-kaynagi-kasa-model-48",
+    "sku": "VTN-100048",
+    "title": "Gigabyte Kasa & Güç Kaynağı Pro Seri 48",
+    "brandSlug": "gigabyte",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 65889,
+    "rating": 3.7,
+    "reviewCount": 333,
+    "stock": 5,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-48-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-48-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-04T17:12:27.788Z"
+  },
+  {
+    "id": "prd-49",
+    "slug": "corsair-dizustu-bilgisayar-model-49",
+    "sku": "VTN-100049",
+    "title": "Corsair Dizüstü Bilgisayar Pro Seri 49",
+    "brandSlug": "corsair",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 67259,
+    "oldPrice": 100387,
+    "discountPercent": 33,
+    "rating": 4,
+    "reviewCount": 340,
+    "stock": 6,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-49-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-49-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-11-03T17:12:27.788Z"
+  },
+  {
+    "id": "prd-50",
+    "slug": "kingston-masaustu-pc-model-50",
+    "sku": "VTN-100050",
+    "title": "Kingston Masaüstü PC Pro Seri 50",
+    "brandSlug": "kingston",
+    "categorySlug": "masaustu-pc",
+    "price": 68629,
+    "rating": 4.3,
+    "reviewCount": 7,
+    "stock": 7,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-50-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-50-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-02T17:12:27.788Z"
+  },
+  {
+    "id": "prd-51",
+    "slug": "asus-ekran-karti-model-51",
+    "sku": "VTN-100051",
+    "title": "ASUS Ekran Kartı Pro Seri 51",
+    "brandSlug": "asus",
+    "categorySlug": "ekran-karti",
+    "price": 69999,
+    "rating": 4.6,
+    "reviewCount": 14,
+    "stock": 8,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-51-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-51-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-11-01T17:12:27.788Z"
+  },
+  {
+    "id": "prd-52",
+    "slug": "msi-islemci-model-52",
+    "sku": "VTN-100052",
+    "title": "MSI İşlemci Pro Seri 52",
+    "brandSlug": "msi",
+    "categorySlug": "islemci",
+    "price": 71369,
+    "oldPrice": 80190,
+    "discountPercent": 11,
+    "rating": 4.9,
+    "reviewCount": 21,
+    "stock": 9,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-52-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-52-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-31T17:12:27.788Z"
+  },
+  {
+    "id": "prd-53",
+    "slug": "lenovo-anakart-model-53",
+    "sku": "VTN-100053",
+    "title": "Lenovo Anakart Pro Seri 53",
+    "brandSlug": "lenovo",
+    "categorySlug": "anakart",
+    "price": 72739,
+    "rating": 3.8,
+    "reviewCount": 28,
+    "stock": 10,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-53-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-53-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-10-30T17:12:27.788Z"
+  },
+  {
+    "id": "prd-54",
+    "slug": "hp-monitor-model-54",
+    "sku": "VTN-100054",
+    "title": "HP Monitör Pro Seri 54",
+    "brandSlug": "hp",
+    "categorySlug": "monitor",
+    "price": 74109,
+    "rating": 4.1,
+    "reviewCount": 35,
+    "stock": 11,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-54-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-54-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-29T17:12:27.788Z"
+  },
+  {
+    "id": "prd-55",
+    "slug": "apple-klavye-mouse-model-55",
+    "sku": "VTN-100055",
+    "title": "Apple Klavye & Mouse Pro Seri 55",
+    "brandSlug": "apple",
+    "categorySlug": "klavye-mouse",
+    "price": 75479,
+    "oldPrice": 87766,
+    "discountPercent": 14,
+    "rating": 4.4,
+    "reviewCount": 42,
+    "stock": 12,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-55-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-55-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-28T17:12:27.788Z"
+  },
+  {
+    "id": "prd-56",
+    "slug": "logitech-kulaklik-model-56",
+    "sku": "VTN-100056",
+    "title": "Logitech G Oyuncu Kulaklığı Pro Seri 56",
+    "brandSlug": "logitech",
+    "categorySlug": "kulaklik",
+    "price": 76849,
+    "rating": 4.7,
+    "reviewCount": 49,
+    "stock": 13,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-56-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-56-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-27T17:12:27.788Z"
+  },
+  {
+    "id": "prd-57",
+    "slug": "samsung-depolama-ssd-model-57",
+    "sku": "VTN-100057",
+    "title": "Samsung SSD & Depolama Pro Seri 57",
+    "brandSlug": "samsung",
+    "categorySlug": "depolama-ssd",
+    "price": 78219,
+    "rating": 3.6,
+    "reviewCount": 56,
+    "stock": 14,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-57-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-57-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-10-26T17:12:27.788Z"
+  },
+  {
+    "id": "prd-58",
+    "slug": "gigabyte-telefon-tablet-model-58",
+    "sku": "VTN-100058",
+    "title": "Gigabyte Telefon & Tablet Pro Seri 58",
+    "brandSlug": "gigabyte",
+    "categorySlug": "telefon-tablet",
+    "price": 79589,
+    "oldPrice": 95890,
+    "discountPercent": 17,
+    "rating": 3.9,
+    "reviewCount": 63,
+    "stock": 15,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-58-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-58-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-25T17:12:27.788Z"
+  },
+  {
+    "id": "prd-59",
+    "slug": "corsair-ag-urunleri-model-59",
+    "sku": "VTN-100059",
+    "title": "Corsair Ağ Ürünleri Pro Seri 59",
+    "brandSlug": "corsair",
+    "categorySlug": "ag-urunleri",
+    "price": 80959,
+    "rating": 4.2,
+    "reviewCount": 70,
+    "stock": 16,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-59-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-59-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-24T17:12:27.788Z"
+  },
+  {
+    "id": "prd-60",
+    "slug": "kingston-guc-kaynagi-kasa-model-60",
+    "sku": "VTN-100060",
+    "title": "Kingston Kasa & Güç Kaynağı Pro Seri 60",
+    "brandSlug": "kingston",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 82329,
+    "rating": 4.5,
+    "reviewCount": 77,
+    "stock": 17,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-60-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-60-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-23T17:12:27.788Z"
+  },
+  {
+    "id": "prd-61",
+    "slug": "asus-dizustu-bilgisayar-model-61",
+    "sku": "VTN-100061",
+    "title": "ASUS Dizüstü Bilgisayar Pro Seri 61",
+    "brandSlug": "asus",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 83699,
+    "oldPrice": 104624,
+    "discountPercent": 20,
+    "rating": 4.8,
+    "reviewCount": 84,
+    "stock": 0,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "ASUS",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-61-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-61-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-10-22T17:12:27.788Z"
+  },
+  {
+    "id": "prd-62",
+    "slug": "msi-masaustu-pc-model-62",
+    "sku": "VTN-100062",
+    "title": "MSI Masaüstü PC Pro Seri 62",
+    "brandSlug": "msi",
+    "categorySlug": "masaustu-pc",
+    "price": 85069,
+    "rating": 3.7,
+    "reviewCount": 91,
+    "stock": 19,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-62-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-62-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-21T17:12:27.788Z"
+  },
+  {
+    "id": "prd-63",
+    "slug": "lenovo-ekran-karti-model-63",
+    "sku": "VTN-100063",
+    "title": "Lenovo Ekran Kartı Pro Seri 63",
+    "brandSlug": "lenovo",
+    "categorySlug": "ekran-karti",
+    "price": 86439,
+    "rating": 4,
+    "reviewCount": 98,
+    "stock": 20,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-63-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-63-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-20T17:12:27.788Z"
+  },
+  {
+    "id": "prd-64",
+    "slug": "hp-islemci-model-64",
+    "sku": "VTN-100064",
+    "title": "HP İşlemci Pro Seri 64",
+    "brandSlug": "hp",
+    "categorySlug": "islemci",
+    "price": 87809,
+    "oldPrice": 114038,
+    "discountPercent": 23,
+    "rating": 4.3,
+    "reviewCount": 105,
+    "stock": 21,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-64-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-64-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-19T17:12:27.788Z"
+  },
+  {
+    "id": "prd-65",
+    "slug": "apple-anakart-model-65",
+    "sku": "VTN-100065",
+    "title": "Apple Anakart Pro Seri 65",
+    "brandSlug": "apple",
+    "categorySlug": "anakart",
+    "price": 89179,
+    "rating": 4.6,
+    "reviewCount": 112,
+    "stock": 22,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-65-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-65-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-10-18T17:12:27.788Z"
+  },
+  {
+    "id": "prd-66",
+    "slug": "logitech-monitor-model-66",
+    "sku": "VTN-100066",
+    "title": "Logitech G Monitör Pro Seri 66",
+    "brandSlug": "logitech",
+    "categorySlug": "monitor",
+    "price": 90549,
+    "rating": 4.9,
+    "reviewCount": 119,
+    "stock": 23,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-66-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-66-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-17T17:12:27.788Z"
+  },
+  {
+    "id": "prd-67",
+    "slug": "samsung-klavye-mouse-model-67",
+    "sku": "VTN-100067",
+    "title": "Samsung Klavye & Mouse Pro Seri 67",
+    "brandSlug": "samsung",
+    "categorySlug": "klavye-mouse",
+    "price": 91919,
+    "oldPrice": 124215,
+    "discountPercent": 26,
+    "rating": 3.8,
+    "reviewCount": 126,
+    "stock": 24,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-67-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-67-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-16T17:12:27.788Z"
+  },
+  {
+    "id": "prd-68",
+    "slug": "gigabyte-kulaklik-model-68",
+    "sku": "VTN-100068",
+    "title": "Gigabyte Oyuncu Kulaklığı Pro Seri 68",
+    "brandSlug": "gigabyte",
+    "categorySlug": "kulaklik",
+    "price": 93289,
+    "rating": 4.1,
+    "reviewCount": 133,
+    "stock": 25,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-68-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-68-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-15T17:12:27.788Z"
+  },
+  {
+    "id": "prd-69",
+    "slug": "corsair-depolama-ssd-model-69",
+    "sku": "VTN-100069",
+    "title": "Corsair SSD & Depolama Pro Seri 69",
+    "brandSlug": "corsair",
+    "categorySlug": "depolama-ssd",
+    "price": 94659,
+    "rating": 4.4,
+    "reviewCount": 140,
+    "stock": 26,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-69-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-69-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-10-14T17:12:27.788Z"
+  },
+  {
+    "id": "prd-70",
+    "slug": "kingston-telefon-tablet-model-70",
+    "sku": "VTN-100070",
+    "title": "Kingston Telefon & Tablet Pro Seri 70",
+    "brandSlug": "kingston",
+    "categorySlug": "telefon-tablet",
+    "price": 96029,
+    "oldPrice": 135252,
+    "discountPercent": 29,
+    "rating": 4.7,
+    "reviewCount": 147,
+    "stock": 27,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-70-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-70-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-13T17:12:27.788Z"
+  },
+  {
+    "id": "prd-71",
+    "slug": "asus-ag-urunleri-model-71",
+    "sku": "VTN-100071",
+    "title": "ASUS Ağ Ürünleri Pro Seri 71",
+    "brandSlug": "asus",
+    "categorySlug": "ag-urunleri",
+    "price": 97399,
+    "rating": 3.6,
+    "reviewCount": 154,
+    "stock": 28,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-71-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-71-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-12T17:12:27.788Z"
+  },
+  {
+    "id": "prd-72",
+    "slug": "msi-guc-kaynagi-kasa-model-72",
+    "sku": "VTN-100072",
+    "title": "MSI Kasa & Güç Kaynağı Pro Seri 72",
+    "brandSlug": "msi",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 98769,
+    "rating": 3.9,
+    "reviewCount": 161,
+    "stock": 29,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-72-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-72-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-11T17:12:27.788Z"
+  },
+  {
+    "id": "prd-73",
+    "slug": "lenovo-dizustu-bilgisayar-model-73",
+    "sku": "VTN-100073",
+    "title": "Lenovo Dizüstü Bilgisayar Pro Seri 73",
+    "brandSlug": "lenovo",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 2139,
+    "oldPrice": 3146,
+    "discountPercent": 32,
+    "rating": 4.2,
+    "reviewCount": 168,
+    "stock": 30,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-73-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-73-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-10-10T17:12:27.788Z"
+  },
+  {
+    "id": "prd-74",
+    "slug": "hp-masaustu-pc-model-74",
+    "sku": "VTN-100074",
+    "title": "HP Masaüstü PC Pro Seri 74",
+    "brandSlug": "hp",
+    "categorySlug": "masaustu-pc",
+    "price": 3509,
+    "rating": 4.5,
+    "reviewCount": 175,
+    "stock": 31,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-74-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-74-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-09T17:12:27.788Z"
+  },
+  {
+    "id": "prd-75",
+    "slug": "apple-ekran-karti-model-75",
+    "sku": "VTN-100075",
+    "title": "Apple Ekran Kartı Pro Seri 75",
+    "brandSlug": "apple",
+    "categorySlug": "ekran-karti",
+    "price": 4879,
+    "rating": 4.8,
+    "reviewCount": 182,
+    "stock": 32,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-75-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-75-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-08T17:12:27.788Z"
+  },
+  {
+    "id": "prd-76",
+    "slug": "logitech-islemci-model-76",
+    "sku": "VTN-100076",
+    "title": "Logitech G İşlemci Pro Seri 76",
+    "brandSlug": "logitech",
+    "categorySlug": "islemci",
+    "price": 6249,
+    "oldPrice": 6943,
+    "discountPercent": 10,
+    "rating": 3.7,
+    "reviewCount": 189,
+    "stock": 0,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "Logitech G",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-76-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-76-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-07T17:12:27.788Z"
+  },
+  {
+    "id": "prd-77",
+    "slug": "samsung-anakart-model-77",
+    "sku": "VTN-100077",
+    "title": "Samsung Anakart Pro Seri 77",
+    "brandSlug": "samsung",
+    "categorySlug": "anakart",
+    "price": 7619,
+    "rating": 4,
+    "reviewCount": 196,
+    "stock": 34,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-77-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-77-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-10-06T17:12:27.788Z"
+  },
+  {
+    "id": "prd-78",
+    "slug": "gigabyte-monitor-model-78",
+    "sku": "VTN-100078",
+    "title": "Gigabyte Monitör Pro Seri 78",
+    "brandSlug": "gigabyte",
+    "categorySlug": "monitor",
+    "price": 8989,
+    "rating": 4.3,
+    "reviewCount": 203,
+    "stock": 35,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-78-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-78-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-05T17:12:27.788Z"
+  },
+  {
+    "id": "prd-79",
+    "slug": "corsair-klavye-mouse-model-79",
+    "sku": "VTN-100079",
+    "title": "Corsair Klavye & Mouse Pro Seri 79",
+    "brandSlug": "corsair",
+    "categorySlug": "klavye-mouse",
+    "price": 10359,
+    "oldPrice": 11907,
+    "discountPercent": 13,
+    "rating": 4.6,
+    "reviewCount": 210,
+    "stock": 36,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-79-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-79-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-04T17:12:27.788Z"
+  },
+  {
+    "id": "prd-80",
+    "slug": "kingston-kulaklik-model-80",
+    "sku": "VTN-100080",
+    "title": "Kingston Oyuncu Kulaklığı Pro Seri 80",
+    "brandSlug": "kingston",
+    "categorySlug": "kulaklik",
+    "price": 11729,
+    "rating": 4.9,
+    "reviewCount": 217,
+    "stock": 37,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-80-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-80-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-10-03T17:12:27.788Z"
+  },
+  {
+    "id": "prd-81",
+    "slug": "asus-depolama-ssd-model-81",
+    "sku": "VTN-100081",
+    "title": "ASUS SSD & Depolama Pro Seri 81",
+    "brandSlug": "asus",
+    "categorySlug": "depolama-ssd",
+    "price": 13099,
+    "rating": 3.8,
+    "reviewCount": 224,
+    "stock": 38,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-81-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-81-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-10-02T17:12:27.788Z"
+  },
+  {
+    "id": "prd-82",
+    "slug": "msi-telefon-tablet-model-82",
+    "sku": "VTN-100082",
+    "title": "MSI Telefon & Tablet Pro Seri 82",
+    "brandSlug": "msi",
+    "categorySlug": "telefon-tablet",
+    "price": 14469,
+    "oldPrice": 17225,
+    "discountPercent": 16,
+    "rating": 4.1,
+    "reviewCount": 231,
+    "stock": 39,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-82-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-82-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-10-01T17:12:27.788Z"
+  },
+  {
+    "id": "prd-83",
+    "slug": "lenovo-ag-urunleri-model-83",
+    "sku": "VTN-100083",
+    "title": "Lenovo Ağ Ürünleri Pro Seri 83",
+    "brandSlug": "lenovo",
+    "categorySlug": "ag-urunleri",
+    "price": 15839,
+    "rating": 4.4,
+    "reviewCount": 238,
+    "stock": 40,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-83-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-83-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-30T17:12:27.788Z"
+  },
+  {
+    "id": "prd-84",
+    "slug": "hp-guc-kaynagi-kasa-model-84",
+    "sku": "VTN-100084",
+    "title": "HP Kasa & Güç Kaynağı Pro Seri 84",
+    "brandSlug": "hp",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 17209,
+    "rating": 4.7,
+    "reviewCount": 245,
+    "stock": 41,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-84-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-84-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-29T17:12:27.788Z"
+  },
+  {
+    "id": "prd-85",
+    "slug": "apple-dizustu-bilgisayar-model-85",
+    "sku": "VTN-100085",
+    "title": "Apple Dizüstü Bilgisayar Pro Seri 85",
+    "brandSlug": "apple",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 18579,
+    "oldPrice": 22937,
+    "discountPercent": 19,
+    "rating": 3.6,
+    "reviewCount": 252,
+    "stock": 42,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-85-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-85-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-09-28T17:12:27.788Z"
+  },
+  {
+    "id": "prd-86",
+    "slug": "logitech-masaustu-pc-model-86",
+    "sku": "VTN-100086",
+    "title": "Logitech G Masaüstü PC Pro Seri 86",
+    "brandSlug": "logitech",
+    "categorySlug": "masaustu-pc",
+    "price": 19949,
+    "rating": 3.9,
+    "reviewCount": 259,
+    "stock": 43,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-86-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-86-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-27T17:12:27.788Z"
+  },
+  {
+    "id": "prd-87",
+    "slug": "samsung-ekran-karti-model-87",
+    "sku": "VTN-100087",
+    "title": "Samsung Ekran Kartı Pro Seri 87",
+    "brandSlug": "samsung",
+    "categorySlug": "ekran-karti",
+    "price": 21319,
+    "rating": 4.2,
+    "reviewCount": 266,
+    "stock": 44,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-87-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-87-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-26T17:12:27.788Z"
+  },
+  {
+    "id": "prd-88",
+    "slug": "gigabyte-islemci-model-88",
+    "sku": "VTN-100088",
+    "title": "Gigabyte İşlemci Pro Seri 88",
+    "brandSlug": "gigabyte",
+    "categorySlug": "islemci",
+    "price": 22689,
+    "oldPrice": 29088,
+    "discountPercent": 22,
+    "rating": 4.5,
+    "reviewCount": 273,
+    "stock": 45,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-88-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-88-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-25T17:12:27.788Z"
+  },
+  {
+    "id": "prd-89",
+    "slug": "corsair-anakart-model-89",
+    "sku": "VTN-100089",
+    "title": "Corsair Anakart Pro Seri 89",
+    "brandSlug": "corsair",
+    "categorySlug": "anakart",
+    "price": 24059,
+    "rating": 4.8,
+    "reviewCount": 280,
+    "stock": 46,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-89-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-89-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-09-24T17:12:27.788Z"
+  },
+  {
+    "id": "prd-90",
+    "slug": "kingston-monitor-model-90",
+    "sku": "VTN-100090",
+    "title": "Kingston Monitör Pro Seri 90",
+    "brandSlug": "kingston",
+    "categorySlug": "monitor",
+    "price": 25429,
+    "rating": 3.7,
+    "reviewCount": 287,
+    "stock": 47,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-90-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-90-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-23T17:12:27.788Z"
+  },
+  {
+    "id": "prd-91",
+    "slug": "asus-klavye-mouse-model-91",
+    "sku": "VTN-100091",
+    "title": "ASUS Klavye & Mouse Pro Seri 91",
+    "brandSlug": "asus",
+    "categorySlug": "klavye-mouse",
+    "price": 26799,
+    "oldPrice": 35732,
+    "discountPercent": 25,
+    "rating": 4,
+    "reviewCount": 294,
+    "stock": 0,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "ASUS",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-91-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-91-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-22T17:12:27.788Z"
+  },
+  {
+    "id": "prd-92",
+    "slug": "msi-kulaklik-model-92",
+    "sku": "VTN-100092",
+    "title": "MSI Oyuncu Kulaklığı Pro Seri 92",
+    "brandSlug": "msi",
+    "categorySlug": "kulaklik",
+    "price": 28169,
+    "rating": 4.3,
+    "reviewCount": 301,
+    "stock": 4,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-92-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-92-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-21T17:12:27.788Z"
+  },
+  {
+    "id": "prd-93",
+    "slug": "lenovo-depolama-ssd-model-93",
+    "sku": "VTN-100093",
+    "title": "Lenovo SSD & Depolama Pro Seri 93",
+    "brandSlug": "lenovo",
+    "categorySlug": "depolama-ssd",
+    "price": 29539,
+    "rating": 4.6,
+    "reviewCount": 308,
+    "stock": 5,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-93-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-93-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-09-20T17:12:27.788Z"
+  },
+  {
+    "id": "prd-94",
+    "slug": "hp-telefon-tablet-model-94",
+    "sku": "VTN-100094",
+    "title": "HP Telefon & Tablet Pro Seri 94",
+    "brandSlug": "hp",
+    "categorySlug": "telefon-tablet",
+    "price": 30909,
+    "oldPrice": 42929,
+    "discountPercent": 28,
+    "rating": 4.9,
+    "reviewCount": 315,
+    "stock": 6,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-94-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-94-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-19T17:12:27.788Z"
+  },
+  {
+    "id": "prd-95",
+    "slug": "apple-ag-urunleri-model-95",
+    "sku": "VTN-100095",
+    "title": "Apple Ağ Ürünleri Pro Seri 95",
+    "brandSlug": "apple",
+    "categorySlug": "ag-urunleri",
+    "price": 32279,
+    "rating": 3.8,
+    "reviewCount": 322,
+    "stock": 7,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-95-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-95-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-18T17:12:27.788Z"
+  },
+  {
+    "id": "prd-96",
+    "slug": "logitech-guc-kaynagi-kasa-model-96",
+    "sku": "VTN-100096",
+    "title": "Logitech G Kasa & Güç Kaynağı Pro Seri 96",
+    "brandSlug": "logitech",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 33649,
+    "rating": 4.1,
+    "reviewCount": 329,
+    "stock": 8,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-96-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-96-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-17T17:12:27.788Z"
+  },
+  {
+    "id": "prd-97",
+    "slug": "samsung-dizustu-bilgisayar-model-97",
+    "sku": "VTN-100097",
+    "title": "Samsung Dizüstü Bilgisayar Pro Seri 97",
+    "brandSlug": "samsung",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 35019,
+    "oldPrice": 50752,
+    "discountPercent": 31,
+    "rating": 4.4,
+    "reviewCount": 336,
+    "stock": 9,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-97-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-97-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-09-16T17:12:27.788Z"
+  },
+  {
+    "id": "prd-98",
+    "slug": "gigabyte-masaustu-pc-model-98",
+    "sku": "VTN-100098",
+    "title": "Gigabyte Masaüstü PC Pro Seri 98",
+    "brandSlug": "gigabyte",
+    "categorySlug": "masaustu-pc",
+    "price": 36389,
+    "rating": 4.7,
+    "reviewCount": 343,
+    "stock": 10,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-98-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-98-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-15T17:12:27.788Z"
+  },
+  {
+    "id": "prd-99",
+    "slug": "corsair-ekran-karti-model-99",
+    "sku": "VTN-100099",
+    "title": "Corsair Ekran Kartı Pro Seri 99",
+    "brandSlug": "corsair",
+    "categorySlug": "ekran-karti",
+    "price": 37759,
+    "rating": 3.6,
+    "reviewCount": 10,
+    "stock": 11,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-99-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-99-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-14T17:12:27.788Z"
+  },
+  {
+    "id": "prd-100",
+    "slug": "kingston-islemci-model-100",
+    "sku": "VTN-100100",
+    "title": "Kingston İşlemci Pro Seri 100",
+    "brandSlug": "kingston",
+    "categorySlug": "islemci",
+    "price": 39129,
+    "oldPrice": 59286,
+    "discountPercent": 34,
+    "rating": 3.9,
+    "reviewCount": 17,
+    "stock": 12,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-100-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-100-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-13T17:12:27.788Z"
+  },
+  {
+    "id": "prd-101",
+    "slug": "asus-anakart-model-101",
+    "sku": "VTN-100101",
+    "title": "ASUS Anakart Pro Seri 101",
+    "brandSlug": "asus",
+    "categorySlug": "anakart",
+    "price": 40499,
+    "rating": 4.2,
+    "reviewCount": 24,
+    "stock": 13,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-101-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-101-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-09-12T17:12:27.788Z"
+  },
+  {
+    "id": "prd-102",
+    "slug": "msi-monitor-model-102",
+    "sku": "VTN-100102",
+    "title": "MSI Monitör Pro Seri 102",
+    "brandSlug": "msi",
+    "categorySlug": "monitor",
+    "price": 41869,
+    "rating": 4.5,
+    "reviewCount": 31,
+    "stock": 14,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-102-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-102-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-11T17:12:27.788Z"
+  },
+  {
+    "id": "prd-103",
+    "slug": "lenovo-klavye-mouse-model-103",
+    "sku": "VTN-100103",
+    "title": "Lenovo Klavye & Mouse Pro Seri 103",
+    "brandSlug": "lenovo",
+    "categorySlug": "klavye-mouse",
+    "price": 43239,
+    "oldPrice": 49135,
+    "discountPercent": 12,
+    "rating": 4.8,
+    "reviewCount": 38,
+    "stock": 15,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-103-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-103-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-10T17:12:27.788Z"
+  },
+  {
+    "id": "prd-104",
+    "slug": "hp-kulaklik-model-104",
+    "sku": "VTN-100104",
+    "title": "HP Oyuncu Kulaklığı Pro Seri 104",
+    "brandSlug": "hp",
+    "categorySlug": "kulaklik",
+    "price": 44609,
+    "rating": 3.7,
+    "reviewCount": 45,
+    "stock": 16,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-104-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-104-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-09T17:12:27.788Z"
+  },
+  {
+    "id": "prd-105",
+    "slug": "apple-depolama-ssd-model-105",
+    "sku": "VTN-100105",
+    "title": "Apple SSD & Depolama Pro Seri 105",
+    "brandSlug": "apple",
+    "categorySlug": "depolama-ssd",
+    "price": 45979,
+    "rating": 4,
+    "reviewCount": 52,
+    "stock": 17,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-105-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-105-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-09-08T17:12:27.788Z"
+  },
+  {
+    "id": "prd-106",
+    "slug": "logitech-telefon-tablet-model-106",
+    "sku": "VTN-100106",
+    "title": "Logitech G Telefon & Tablet Pro Seri 106",
+    "brandSlug": "logitech",
+    "categorySlug": "telefon-tablet",
+    "price": 47349,
+    "oldPrice": 55705,
+    "discountPercent": 15,
+    "rating": 4.3,
+    "reviewCount": 59,
+    "stock": 0,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "Logitech G",
+      "StokDurumu": "Tükendi"
+    },
+    "variants": [
+      {
+        "id": "var-106-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-106-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-07T17:12:27.788Z"
+  },
+  {
+    "id": "prd-107",
+    "slug": "samsung-ag-urunleri-model-107",
+    "sku": "VTN-100107",
+    "title": "Samsung Ağ Ürünleri Pro Seri 107",
+    "brandSlug": "samsung",
+    "categorySlug": "ag-urunleri",
+    "price": 48719,
+    "rating": 4.6,
+    "reviewCount": 66,
+    "stock": 19,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-107-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-107-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-06T17:12:27.788Z"
+  },
+  {
+    "id": "prd-108",
+    "slug": "gigabyte-guc-kaynagi-kasa-model-108",
+    "sku": "VTN-100108",
+    "title": "Gigabyte Kasa & Güç Kaynağı Pro Seri 108",
+    "brandSlug": "gigabyte",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 50089,
+    "rating": 4.9,
+    "reviewCount": 73,
+    "stock": 20,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-108-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-108-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-05T17:12:27.788Z"
+  },
+  {
+    "id": "prd-109",
+    "slug": "corsair-dizustu-bilgisayar-model-109",
+    "sku": "VTN-100109",
+    "title": "Corsair Dizüstü Bilgisayar Pro Seri 109",
+    "brandSlug": "corsair",
+    "categorySlug": "dizustu-bilgisayar",
+    "price": 51459,
+    "oldPrice": 62755,
+    "discountPercent": 18,
+    "rating": 3.8,
+    "reviewCount": 80,
+    "stock": 21,
+    "images": [
+      "/images/products/p-1-a.jpg",
+      "/images/products/p-1-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Dizüstü Bilgisayar",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-109-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-109-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": true,
+    "createdAt": "2026-09-04T17:12:27.788Z"
+  },
+  {
+    "id": "prd-110",
+    "slug": "kingston-masaustu-pc-model-110",
+    "sku": "VTN-100110",
+    "title": "Kingston Masaüstü PC Pro Seri 110",
+    "brandSlug": "kingston",
+    "categorySlug": "masaustu-pc",
+    "price": 52829,
+    "rating": 4.1,
+    "reviewCount": 87,
+    "stock": 22,
+    "images": [
+      "/images/products/p-2-a.jpg",
+      "/images/products/p-2-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Masaüstü PC",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-110-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-110-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-03T17:12:27.788Z"
+  },
+  {
+    "id": "prd-111",
+    "slug": "asus-ekran-karti-model-111",
+    "sku": "VTN-100111",
+    "title": "ASUS Ekran Kartı Pro Seri 111",
+    "brandSlug": "asus",
+    "categorySlug": "ekran-karti",
+    "price": 54199,
+    "rating": 4.4,
+    "reviewCount": 94,
+    "stock": 23,
+    "images": [
+      "/images/products/p-3-a.jpg",
+      "/images/products/p-3-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ekran Kartı",
+      "Marka": "ASUS",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-111-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-111-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-09-02T17:12:27.788Z"
+  },
+  {
+    "id": "prd-112",
+    "slug": "msi-islemci-model-112",
+    "sku": "VTN-100112",
+    "title": "MSI İşlemci Pro Seri 112",
+    "brandSlug": "msi",
+    "categorySlug": "islemci",
+    "price": 55569,
+    "oldPrice": 70341,
+    "discountPercent": 21,
+    "rating": 4.7,
+    "reviewCount": 101,
+    "stock": 24,
+    "images": [
+      "/images/products/p-4-a.jpg",
+      "/images/products/p-4-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "İşlemci",
+      "Marka": "MSI",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-112-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-112-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-09-01T17:12:27.788Z"
+  },
+  {
+    "id": "prd-113",
+    "slug": "lenovo-anakart-model-113",
+    "sku": "VTN-100113",
+    "title": "Lenovo Anakart Pro Seri 113",
+    "brandSlug": "lenovo",
+    "categorySlug": "anakart",
+    "price": 56939,
+    "rating": 3.6,
+    "reviewCount": 108,
+    "stock": 25,
+    "images": [
+      "/images/products/p-5-a.jpg",
+      "/images/products/p-5-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Anakart",
+      "Marka": "Lenovo",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-113-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-113-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-08-31T17:12:27.788Z"
+  },
+  {
+    "id": "prd-114",
+    "slug": "hp-monitor-model-114",
+    "sku": "VTN-100114",
+    "title": "HP Monitör Pro Seri 114",
+    "brandSlug": "hp",
+    "categorySlug": "monitor",
+    "price": 58309,
+    "rating": 3.9,
+    "reviewCount": 115,
+    "stock": 26,
+    "images": [
+      "/images/products/p-6-a.jpg",
+      "/images/products/p-6-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Monitör",
+      "Marka": "HP",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-114-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-114-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-08-30T17:12:27.788Z"
+  },
+  {
+    "id": "prd-115",
+    "slug": "apple-klavye-mouse-model-115",
+    "sku": "VTN-100115",
+    "title": "Apple Klavye & Mouse Pro Seri 115",
+    "brandSlug": "apple",
+    "categorySlug": "klavye-mouse",
+    "price": 59679,
+    "oldPrice": 78525,
+    "discountPercent": 24,
+    "rating": 4.2,
+    "reviewCount": 122,
+    "stock": 27,
+    "images": [
+      "/images/products/p-7-a.jpg",
+      "/images/products/p-7-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Klavye & Mouse",
+      "Marka": "Apple",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-115-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-115-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-08-29T17:12:27.788Z"
+  },
+  {
+    "id": "prd-116",
+    "slug": "logitech-kulaklik-model-116",
+    "sku": "VTN-100116",
+    "title": "Logitech G Oyuncu Kulaklığı Pro Seri 116",
+    "brandSlug": "logitech",
+    "categorySlug": "kulaklik",
+    "price": 61049,
+    "rating": 4.5,
+    "reviewCount": 129,
+    "stock": 28,
+    "images": [
+      "/images/products/p-8-a.jpg",
+      "/images/products/p-8-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Oyuncu Kulaklığı",
+      "Marka": "Logitech G",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-116-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-116-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-08-28T17:12:27.788Z"
+  },
+  {
+    "id": "prd-117",
+    "slug": "samsung-depolama-ssd-model-117",
+    "sku": "VTN-100117",
+    "title": "Samsung SSD & Depolama Pro Seri 117",
+    "brandSlug": "samsung",
+    "categorySlug": "depolama-ssd",
+    "price": 62419,
+    "rating": 4.8,
+    "reviewCount": 136,
+    "stock": 29,
+    "images": [
+      "/images/products/p-9-a.jpg",
+      "/images/products/p-9-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "SSD & Depolama",
+      "Marka": "Samsung",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-117-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-117-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": true,
+    "isCampaign": false,
+    "createdAt": "2026-08-27T17:12:27.788Z"
+  },
+  {
+    "id": "prd-118",
+    "slug": "gigabyte-telefon-tablet-model-118",
+    "sku": "VTN-100118",
+    "title": "Gigabyte Telefon & Tablet Pro Seri 118",
+    "brandSlug": "gigabyte",
+    "categorySlug": "telefon-tablet",
+    "price": 63789,
+    "oldPrice": 87382,
+    "discountPercent": 27,
+    "rating": 3.7,
+    "reviewCount": 143,
+    "stock": 30,
+    "images": [
+      "/images/products/p-10-a.jpg",
+      "/images/products/p-10-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Telefon & Tablet",
+      "Marka": "Gigabyte",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-118-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-118-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": true,
+    "createdAt": "2026-08-26T17:12:27.788Z"
+  },
+  {
+    "id": "prd-119",
+    "slug": "corsair-ag-urunleri-model-119",
+    "sku": "VTN-100119",
+    "title": "Corsair Ağ Ürünleri Pro Seri 119",
+    "brandSlug": "corsair",
+    "categorySlug": "ag-urunleri",
+    "price": 65159,
+    "rating": 4,
+    "reviewCount": 150,
+    "stock": 31,
+    "images": [
+      "/images/products/p-11-a.jpg",
+      "/images/products/p-11-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Ağ Ürünleri",
+      "Marka": "Corsair",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-119-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-119-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-08-25T17:12:27.788Z"
+  },
+  {
+    "id": "prd-120",
+    "slug": "kingston-guc-kaynagi-kasa-model-120",
+    "sku": "VTN-100120",
+    "title": "Kingston Kasa & Güç Kaynağı Pro Seri 120",
+    "brandSlug": "kingston",
+    "categorySlug": "guc-kaynagi-kasa",
+    "price": 66529,
+    "rating": 4.3,
+    "reviewCount": 157,
+    "stock": 32,
+    "images": [
+      "/images/products/p-12-a.jpg",
+      "/images/products/p-12-b.svg"
+    ],
+    "specs": {
+      "Garanti": "24 Ay Resmi Distribütör",
+      "Kategori": "Kasa & Güç Kaynağı",
+      "Marka": "Kingston",
+      "StokDurumu": "Stokta"
+    },
+    "variants": [
+      {
+        "id": "var-120-1",
+        "label": "Standart Paket",
+        "color": "Siyah",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "id": "var-120-2",
+        "label": "Plus Paket",
+        "color": "Grafit",
+        "priceDelta": 1500,
+        "stock": 6
+      }
+    ],
+    "isFeatured": false,
+    "isCampaign": false,
+    "createdAt": "2026-08-24T17:12:27.788Z"
+  }
+]

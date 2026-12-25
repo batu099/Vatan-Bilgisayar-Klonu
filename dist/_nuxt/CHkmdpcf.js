@@ -1,0 +1,1 @@
+import{d as e,c as t,m as s,o as c}from"./CtLyk3WQ.js";const l=["src","alt"],m=e({__name:"VImage",props:{src:{},alt:{},aspect:{}},setup(a){return(n,o)=>(c(),t("img",{src:a.src,alt:a.alt,class:"v-image",style:s({aspectRatio:a.aspect??"4 / 3"}),loading:"lazy"},null,12,l))}});export{m as _};

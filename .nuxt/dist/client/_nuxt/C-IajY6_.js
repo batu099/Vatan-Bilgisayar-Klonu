@@ -1,0 +1,1 @@
+import{d as i,u as a,c as o,a as t,o as n}from"./CtLyk3WQ.js";const s={class:"vtn-container"},c=i({__name:"iletisim",setup(l){return a({title:"İletişim",description:"İletişim ve mağaza bilgileri."}),(r,e)=>(n(),o("div",s,[...e[0]||(e[0]=[t("h1",null,"İletişim",-1),t("p",null,"Eğitim projesi iletişim noktası: destek@ornek-vatan-klon.local",-1)])]))}});export{c as default};

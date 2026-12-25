@@ -1,0 +1,72 @@
+[
+  {
+    "id": "br-1",
+    "slug": "asus",
+    "name": "ASUS",
+    "logoUrl": "/images/brands/asus.svg",
+    "featured": true
+  },
+  {
+    "id": "br-2",
+    "slug": "msi",
+    "name": "MSI",
+    "logoUrl": "/images/brands/msi.svg",
+    "featured": true
+  },
+  {
+    "id": "br-3",
+    "slug": "lenovo",
+    "name": "Lenovo",
+    "logoUrl": "/images/brands/lenovo.svg",
+    "featured": true
+  },
+  {
+    "id": "br-4",
+    "slug": "hp",
+    "name": "HP",
+    "logoUrl": "/images/brands/hp.svg",
+    "featured": true
+  },
+  {
+    "id": "br-5",
+    "slug": "apple",
+    "name": "Apple",
+    "logoUrl": "/images/brands/apple.svg",
+    "featured": true
+  },
+  {
+    "id": "br-6",
+    "slug": "logitech",
+    "name": "Logitech G",
+    "logoUrl": "/images/brands/logitech.svg",
+    "featured": true
+  },
+  {
+    "id": "br-7",
+    "slug": "samsung",
+    "name": "Samsung",
+    "logoUrl": "/images/brands/samsung.svg",
+    "featured": true
+  },
+  {
+    "id": "br-8",
+    "slug": "gigabyte",
+    "name": "Gigabyte",
+    "logoUrl": "/images/brands/gigabyte.svg",
+    "featured": true
+  },
+  {
+    "id": "br-9",
+    "slug": "corsair",
+    "name": "Corsair",
+    "logoUrl": "/images/brands/corsair.svg",
+    "featured": false
+  },
+  {
+    "id": "br-10",
+    "slug": "kingston",
+    "name": "Kingston",
+    "logoUrl": "/images/brands/kingston.svg",
+    "featured": false
+  }
+]

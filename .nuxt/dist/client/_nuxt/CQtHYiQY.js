@@ -1,0 +1,1 @@
+import{d as o,c as n,a as t,t as s,s as l,o as r}from"./CtLyk3WQ.js";const c={class:"m-empty"},d=o({__name:"EmptyState",props:{title:{},description:{}},setup(e){return(a,i)=>(r(),n("div",c,[t("h3",null,s(e.title),1),t("p",null,s(e.description),1),l(a.$slots,"default")]))}});export{d as _};

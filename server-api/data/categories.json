@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "dizustu-bilgisayar",
+    "name": "Dizüstü Bilgisayar",
+    "icon": "laptop",
+    "productCount": 10
+  },
+  {
+    "id": "cat-2",
+    "slug": "masaustu-pc",
+    "name": "Masaüstü PC",
+    "icon": "pc",
+    "productCount": 10
+  },
+  {
+    "id": "cat-3",
+    "slug": "ekran-karti",
+    "name": "Ekran Kartı",
+    "icon": "gpu",
+    "productCount": 10
+  },
+  {
+    "id": "cat-4",
+    "slug": "islemci",
+    "name": "İşlemci",
+    "icon": "cpu",
+    "productCount": 10
+  },
+  {
+    "id": "cat-5",
+    "slug": "anakart",
+    "name": "Anakart",
+    "icon": "board",
+    "productCount": 10
+  },
+  {
+    "id": "cat-6",
+    "slug": "monitor",
+    "name": "Monitör",
+    "icon": "monitor",
+    "productCount": 10
+  },
+  {
+    "id": "cat-7",
+    "slug": "klavye-mouse",
+    "name": "Klavye & Mouse",
+    "icon": "mouse",
+    "productCount": 10
+  },
+  {
+    "id": "cat-8",
+    "slug": "kulaklik",
+    "name": "Oyuncu Kulaklığı",
+    "icon": "headset",
+    "productCount": 10
+  },
+  {
+    "id": "cat-9",
+    "slug": "depolama-ssd",
+    "name": "SSD & Depolama",
+    "icon": "ssd",
+    "productCount": 10
+  },
+  {
+    "id": "cat-10",
+    "slug": "telefon-tablet",
+    "name": "Telefon & Tablet",
+    "icon": "phone",
+    "productCount": 10
+  },
+  {
+    "id": "cat-11",
+    "slug": "ag-urunleri",
+    "name": "Ağ Ürünleri",
+    "icon": "router",
+    "productCount": 10
+  },
+  {
+    "id": "cat-12",
+    "slug": "guc-kaynagi-kasa",
+    "name": "Kasa & Güç Kaynağı",
+    "icon": "case",
+    "productCount": 10
+  }
+]

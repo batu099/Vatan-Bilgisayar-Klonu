@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cmp-1",
+    "slug": "hafta-sonu-donanim-gunleri",
+    "title": "Hafta Sonu Donanım Günleri",
+    "subtitle": "Seçili ekran kartı, SSD ve monitörlerde %25’e varan indirim",
+    "badgeText": "FIRSAT",
+    "imageUrl": "/images/campaigns/cmp-1.svg",
+    "endsAt": "2026-12-31T23:59:59Z",
+    "categorySlug": "ekran-karti"
+  },
+  {
+    "id": "cmp-2",
+    "slug": "ogrenci-dizustu-kampanyasi",
+    "title": "Mühendislik & Öğrenci Dizüstü Fırsatları",
+    "subtitle": "Hafif kasa, uzun pil ömrü ve peşin fiyatına taksit",
+    "badgeText": "KAMPANYA",
+    "imageUrl": "/images/campaigns/cmp-2.svg",
+    "endsAt": "2026-12-31T23:59:59Z",
+    "categorySlug": "dizustu-bilgisayar"
+  },
+  {
+    "id": "cmp-3",
+    "slug": "espor-cevre-birimleri",
+    "title": "E-Spor Çevre Birimleri Haftası",
+    "subtitle": "Düşük gecikmeli mouse, mekanik klavye ve kulaklıklar",
+    "badgeText": "YENİ",
+    "imageUrl": "/images/campaigns/cmp-3.svg",
+    "endsAt": "2026-12-31T23:59:59Z",
+    "categorySlug": "klavye-mouse"
+  }
+]
